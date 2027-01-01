@@ -50,21 +50,12 @@ ESP32 嵌入式开发合集（C/C++，PlatformIO），16 个工程分 4 类：�
 ## 📊 GitHub 统计
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Hzx5556&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=transparent" height="150" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hzx5556&layout=compact&hide_border=true&theme=transparent" height="150" alt="langs" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=Hzx5556&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=transparent" height="150" alt="stats" />
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Hzx5556&layout=compact&hide_border=true&theme=transparent" height="150" alt="langs" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Hzx5556&hide_border=true&locale=cn&short_stats=true" height="150" alt="streak" />
-</div>
-
-## 🐍 贡献贪吃蛇
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hzx5556/Hzx5556/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Hzx5556/Hzx5556/output/github-contribution-grid-snake.svg" width="100%" alt="snake" />
-  </picture>
+  <img src="https://streak-stats.demolab.com?user=Hzx5556&hide_border=true" height="150" alt="streak" />
 </div>
 
 ## 📫 联系我
