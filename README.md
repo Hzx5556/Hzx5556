@@ -17,6 +17,11 @@
 - 🤖 **多智能体编排**：`tiny-agent-team` —— 零依赖 Node.js 实现「主 Agent 规划 → DAG 校验 → 子 Agent 并行执行 → 汇总报告」，带预算护栏、工作区沙箱与可视化 HTML 报告，41 项测试全通过
 - 📮 **跨平台 Agent 协作协议**：`agent-task-mailbox` —— 纯文件信箱协议，让互不开放接口的两个 AI（如 OpenCode ↔ WorkBuddy）通过 inbox/outbox 互相派活，零代码零依赖
 
+## 🌱 开源贡献
+
+- [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside)（岸舰导弹 · 向海军论文开炮 —— 开源研究证据登记库）：**首个开源贡献已被合并** 🎉 —— 搜索标识解析修复 + 测试（[PR #555](https://github.com/stlin256/paper-broadside/pull/555)，2026-12-31 合并），已列入项目贡献者墙
+- 另有一个工程维护文档 PR（[#553](https://github.com/stlin256/paper-broadside/pull/553)）按维护者反馈修订中，待复审
+
 ## 📦 代表项目
 
 ### ⚡ [ESP32-Projects](https://github.com/Hzx5556/ESP32-Projects)
